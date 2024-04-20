@@ -25,6 +25,7 @@ In the screenshots below, you will find a detailed description of our validation
 9. Creating a directory. So, we ought to create a directory to store the configuration files and keys of Validatrium’s node.
 
 **Infrastructure for the Node**
+
 In this chapter we will try to explain the main settings for the infrastructure and why it matters. To ensure the reliability and availability of our validator node, it is recommended to use the following infrastructure parameters:
 
 Baremetal servers. For operating the validator node, it is preferable to use servers with a Ryzen 9 5950x CPU, 128GB ECC RAM, 2x4TB NVME SSD, and a 1GB/s network connection or equivalent.
