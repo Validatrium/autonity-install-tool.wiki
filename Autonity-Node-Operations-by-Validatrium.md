@@ -5,6 +5,7 @@ In this article, [Validatrium](https://validatrium.com/) Team will discuss the k
 In the screenshots below, you will find a detailed description of our validation/public RPC node setup and hosting infrastructure, exploring design tradeoffs.
 
 **Installing a Validator Node**
+
 1. Installing GOlang and EthKey. Our Team should ensure that [GOlang](https://go.dev/doc/install) and [EthKey](https://ethkey.net/) are installed on our server, as they are necessary for the operation of the validator node.
 
 2. Installing Pipx and the aut tool for Ubuntu 20.04. What we need to do here is to install [Pipx](https://github.com/pypa/pipx), and execute the necessary commands for your operating system. Then install the aut tool, which will help manage the validator node.
@@ -45,6 +46,7 @@ This provides reliable monitoring and alerting about problems but may require ad
 Setting up a validator node and its infrastructure for hosting is a key step in ensuring the stable operation of the Validatrium node and maximizing the return on participating in transaction validation. Therefore, when choosing and setting up infrastructure for the validator node, it is necessary to consider these tradeoffs and find the optimal balance between reliability, performance, and costs.
 
 **Conclusion**
+
 Setting up a validator node and its infrastructure for hosting is a crucial step in ensuring the stability and efficiency of a blockchain network. In the context of the Autonity project, the Validatrium validator node offers several advantages and plays a key role in the network’s operation.
 
 One of the key benefits of using Validatrium as a validator node is its robust infrastructure, which includes baremetal servers with high-performance specifications. This infrastructure ensures reliability and performance, crucial for maintaining the integrity of the Autonity network.
