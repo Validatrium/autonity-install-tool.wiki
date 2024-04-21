@@ -1,7 +1,6 @@
 for generating cryptographic keys and wallets for different purposes within a blockchain network based on the Autonity protocol. Let's break down each part:
 
-    **Generating nodekey:**
-
+    Generating nodekey:
         This step generates the main key for a node, which is used to derive the validator address and enode.
         The genAutonityKeys command is used to generate the nodekey and write the corresponding address.
         The output includes the node address and public key.
